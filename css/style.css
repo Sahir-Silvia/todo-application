@@ -1,0 +1,98 @@
+/* My Daily Tasks — Todo Application styling */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+  line-height: 1.5;
+}
+.app-header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.app-header h1 { font-size: 2rem; }
+.app-header p { opacity: 0.9; }
+.container { max-width: 860px; margin: 1.5rem auto; padding: 0 1rem; }
+section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+h2 { font-size: 1.15rem; margin-bottom: 0.9rem; color: #1e40af; }
+.task-form {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.field { display: flex; flex-direction: column; gap: 0.3rem; }
+.field-title { flex: 1 1 240px; }
+label { font-size: 0.85rem; font-weight: 600; color: #374151; }
+input[type="text"], input[type="date"], select {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #ffffff;
+}
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 1rem;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.btn-add { background: #2563eb; color: #ffffff; font-weight: 600; }
+.btn-add:hover { background: #1d4ed8; }
+.filters { display: flex; gap: 0.5rem; }
+.btn-filter { background: #e2e8f0; color: #334155; }
+.btn-filter.active { background: #2563eb; color: #ffffff; font-weight: 600; }
+.task-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+.task {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+  background: #f8fafc;
+}
+.task-title { flex: 1 1 200px; font-weight: 500; }
+.task.completed .task-title { text-decoration: line-through; color: #94a3b8; }
+.badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  color: #ffffff;
+}
+.badge-low { background: #16a34a; }
+.badge-medium { background: #d97706; }
+.badge-high { background: #dc2626; }
+.due { font-size: 0.85rem; color: #64748b; }
+.actions { display: flex; gap: 0.4rem; }
+.btn-edit { background: #f59e0b; color: #ffffff; padding: 0.35rem 0.8rem; }
+.btn-delete { background: #ef4444; color: #ffffff; padding: 0.35rem 0.8rem; }
+.app-footer { text-align: center; color: #64748b; font-size: 0.85rem; padding: 1rem; }
+
+/* Responsive design: stack form fields and task rows on small screens */
+@media (max-width: 640px) {
+  .app-header h1 { font-size: 1.5rem; }
+  .task-form { flex-direction: column; align-items: stretch; }
+  .field, .field-title { flex: none; width: 100%; }
+  .btn-add { width: 100%; }
+  .filters { flex-wrap: wrap; }
+  .task { flex-direction: column; align-items: flex-start; }
+  .task-title { flex: none; }
+  .actions { width: 100%; }
+  .actions .btn { flex: 1; }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  .container { max-width: 680px; }
+  .field-title { flex-basis: 100%; }
+}
