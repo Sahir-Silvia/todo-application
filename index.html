@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your daily tasks</p>
+  </header>
+
+  <main class="container">
+    <section class="add-task" aria-label="Add a new task">
+      <h2>Add New Task</h2>
+      <form class="task-form">
+        <div class="field field-title">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" name="task-title" placeholder="e.g. Complete DigiSkills lesson">
+        </div>
+        <div class="field">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date" name="due-date">
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <section class="filters" aria-label="Filter tasks">
+      <button type="button" class="btn btn-filter active">All</button>
+      <button type="button" class="btn btn-filter">Active</button>
+      <button type="button" class="btn btn-filter">Completed</button>
+    </section>
+
+    <section class="task-list-section" aria-label="Task list">
+      <h2>Tasks</h2>
+      <ul class="task-list">
+        <li class="task completed">
+          <input type="checkbox" checked aria-label="Mark complete">
+          <span class="task-title">Watch Full Stack Development lessons</span>
+          <span class="badge badge-high">High</span>
+          <span class="due">Due: 25 Dec 2026</span>
+          <span class="actions"><button type="button" class="btn btn-edit">Edit</button><button type="button" class="btn btn-delete">Delete</button></span>
+        </li>
+        <li class="task">
+          <input type="checkbox" aria-label="Mark complete">
+          <span class="task-title">Practice Express routing</span>
+          <span class="badge badge-high">High</span>
+          <span class="due">Due: 26 Dec 2026</span>
+          <span class="actions"><button type="button" class="btn btn-edit">Edit</button><button type="button" class="btn btn-delete">Delete</button></span>
+        </li>
+        <li class="task">
+          <input type="checkbox" aria-label="Mark complete">
+          <span class="task-title">Prepare exercise solution file</span>
+          <span class="badge badge-medium">Medium</span>
+          <span class="due">Due: 28 Dec 2026</span>
+          <span class="actions"><button type="button" class="btn btn-edit">Edit</button><button type="button" class="btn btn-delete">Delete</button></span>
+        </li>
+        <li class="task completed">
+          <input type="checkbox" checked aria-label="Mark complete">
+          <span class="task-title">Push practice code to GitHub</span>
+          <span class="badge badge-medium">Medium</span>
+          <span class="due">Due: 25 Dec 2026</span>
+          <span class="actions"><button type="button" class="btn btn-edit">Edit</button><button type="button" class="btn btn-delete">Delete</button></span>
+        </li>
+        <li class="task">
+          <input type="checkbox" aria-label="Mark complete">
+          <span class="task-title">Revise CSS Flexbox and Grid</span>
+          <span class="badge badge-low">Low</span>
+          <span class="due">Due: 30 Dec 2026</span>
+          <span class="actions"><button type="button" class="btn btn-edit">Edit</button><button type="button" class="btn btn-delete">Delete</button></span>
+        </li>
+        <li class="task">
+          <input type="checkbox" aria-label="Mark complete">
+          <span class="task-title">Plan next week study schedule</span>
+          <span class="badge badge-low">Low</span>
+          <span class="due">Due: 31 Dec 2026</span>
+          <span class="actions"><button type="button" class="btn btn-edit">Edit</button><button type="button" class="btn btn-delete">Delete</button></span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>My Daily Tasks — DigiSkills Batch-05, Full Stack Development with MERN, Hands-on Exercise No. 1</p>
+  </footer>
+</body>
+</html>
